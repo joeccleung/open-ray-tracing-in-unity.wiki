@@ -10,6 +10,22 @@ The image below illustrates the flow of the GPU ray-tracing program. Blocks in b
 
 ## GPU Program Interface
 
+### Closest Hit Shader
+Allow programming on how to shade at the ray hit point of a surface of primitive.
+
+**Returns:** float3, the color at the ray hit point of a surface of primitive.
+
+| Type | Argument | Description |
+| ---- | -------- | ----------- |
+| inout Ray | ray | The ray that hit the primitive |
+| RayHit | hit | The RayHit that contains information about the ray-primitive intersection |
+| float3 | ambientLightUpper | The ambient color |
+| float3 | secondaryRayColor | The ray-tracing results from the combination of all its secondary rays |
+
+**Naming Convention:** The name of the closest hit shader
+
+***
+
 ### Number Of Ray
 Returns how many primary rays should be cast from this pixel. It is part of the ray generation shader.
 
