@@ -41,3 +41,16 @@ Allow programming on how the primary ray be generated for this pixel.
 
 **Naming Convention:** The name of the ray generation shader
 
+***
+
+### Miss Shader
+Allow programming on how to handle rays that hit outside the scene, such as skybox.
+
+**Returns:** Color
+
+| Type | Argument | Description |
+| ---- | -------- | ----------- |
+| float3 | direction | The direction of the ray that did not hit anything in the scene |
+
+***
+
