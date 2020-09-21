@@ -22,3 +22,22 @@ Returns how many primary rays should be cast from this pixel. It is part of the 
 | uint3 | id | The (x,y) coordinate of the pixel this program is associate |
 
 **Naming Convention:** The name of the ray generation shader + NumberOfRay. For example: CustomOrthographicNumberOfRay()
+
+
+***
+
+
+### Ray Generation Shader
+Allow programming on how the primary ray be generated for this pixel.
+
+**Returns:** Ray struct
+
+| Type | Argument | Description |
+| ---- | -------- | ----------- |
+| uint | width | The width of the overall output texture |
+| uint | height | The height of the overall output texture |
+| uint3 | id | The (x,y) coordinate of the pixel this program is associate |
+| uint | iter | The iteration counter of this pixel, if there are multiple primary rays on this pixel |
+
+**Naming Convention:** The name of the ray generation shader
+
