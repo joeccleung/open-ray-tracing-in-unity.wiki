@@ -39,9 +39,18 @@ Returns how many primary rays should be cast from this pixel. It is part of the 
 
 **Naming Convention:** The name of the ray generation shader + NumberOfRay. For example: CustomOrthographicNumberOfRay()
 
-
 ***
 
+### Miss Shader
+Allow programming on how to handle rays that hit outside the scene, such as skybox.
+
+**Returns:** Color
+
+| Type | Argument | Description |
+| ---- | -------- | ----------- |
+| float3 | direction | The direction of the ray that did not hit anything in the scene |
+
+***
 
 ### Ray Generation Shader
 Allow programming on how the primary ray be generated for this pixel.
@@ -59,14 +68,16 @@ Allow programming on how the primary ray be generated for this pixel.
 
 ***
 
-### Miss Shader
-Allow programming on how to handle rays that hit outside the scene, such as skybox.
+### Secondary Ray Generation Shader
+Allow programming on how the secondary rays dispatched from a hit point on the primitive.
+The shader should return SecRaysAtHit structure that contains any secondary rays.
 
-**Returns:** Color
+**Returns:** void
 
 | Type | Argument | Description |
 | ---- | -------- | ----------- |
-| float3 | direction | The direction of the ray that did not hit anything in the scene |
+| inout Ray | ray | The ray that hit the primitive |
+| RayHit | hit | The RayHit that contains information about the ray-primitive intersection
+| input SecRaysAtHit | secRaysAtHit | The 
 
-***
-
+**Naming Convention:** The name of the ray generation shader + _ + SecRays
