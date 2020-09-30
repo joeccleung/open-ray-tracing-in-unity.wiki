@@ -8,7 +8,7 @@ In this project, we will design and implement a ray-trace framework based on pro
 ## Framework Architecture Overview
 
 The framework consists of 2 major components:
-* Scriptable Render Pipeline - Parsing data from Unity scene to feed GPU ray-tracing program
-* GPU Ray-tracing program - Perform ray-tracing
+* [Scriptable Render Pipeline](https://github.com/joeccleung/open-ray-tracing-in-unity/wiki/Scriptable-Rendering-Pipeline) - Parsing data from Unity scene to feed GPU ray-tracing program
+* [GPU Ray-tracing program ](https://github.com/joeccleung/open-ray-tracing-in-unity/wiki/Per-Pixel-GPU-Ray-Tracing-Program)- Perform ray-tracing
 
 ![Image of System Overview](https://squawker-ee149.firebaseapp.com/images/System.jpg)
