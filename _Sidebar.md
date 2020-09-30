@@ -1,1 +1,1 @@
-Test our custom side bar
+Scriptable Render Pipeline
